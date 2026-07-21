@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Main Calculator Section -->
+        <div class="calculator-wrapper">
+            <h1 class="title">Calculator</h1>
+            
+            <!-- Display Screen -->
+            <div class="display-screen">
+                <input type="text" id="display" class="display" readonly placeholder="0" value="0">
+                <div class="previous-input" id="previousInput"></div>
+            </div>
+
+            <!-- Button Grid -->
+            <div class="button-grid">
+                <!-- Row 1: Clear and Operations -->
+                <button class="btn btn-clear" data-action="clear">C</button>
+                <button class="btn btn-delete" data-action="delete">⌫</button>
+                <button class="btn btn-operator" data-operator="%">%</button>
+                <button class="btn btn-operator" data-operator="/">÷</button>
+
+                <!-- Row 2 -->
+                <button class="btn btn-number" data-number="7">7</button>
+                <button class="btn btn-number" data-number="8">8</button>
+                <button class="btn btn-number" data-number="9">9</button>
+                <button class="btn btn-operator" data-operator="*">×</button>
+
+                <!-- Row 3 -->
+                <button class="btn btn-number" data-number="4">4</button>
+                <button class="btn btn-number" data-number="5">5</button>
+                <button class="btn btn-number" data-number="6">6</button>
+                <button class="btn btn-operator" data-operator="-">−</button>
+
+                <!-- Row 4 -->
+                <button class="btn btn-number" data-number="1">1</button>
+                <button class="btn btn-number" data-number="2">2</button>
+                <button class="btn btn-number" data-number="3">3</button>
+                <button class="btn btn-operator" data-operator="+">+</button>
+
+                <!-- Row 5: Zero and Decimal -->
+                <button class="btn btn-number btn-zero" data-number="0">0</button>
+                <button class="btn btn-decimal" data-action="decimal">.</button>
+                <button class="btn btn-equals" data-action="equals">=</button>
+            </div>
+
+            <!-- Error Display -->
+            <div id="errorDisplay" class="error-display"></div>
+        </div>
+
+        <!-- Calculation History Section -->
+        <div class="history-wrapper">
+            <h2 class="history-title">History</h2>
+            <div class="history-content">
+                <ul id="historyList" class="history-list">
+                    <li class="history-empty">No calculations yet</li>
+                </ul>
+            </div>
+            <button class="btn btn-clear-history" id="clearHistoryBtn">Clear History</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Interactive Calculator. Use keyboard numbers, operators, Enter for equals, Backspace for delete, and Escape to clear.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
